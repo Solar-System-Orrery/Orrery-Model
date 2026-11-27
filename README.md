@@ -116,7 +116,7 @@ A clockwork orrery and a digital orrery can share the same planet list. The lice
 
 One model. A digital orrery you can run, or a mechanical orrery you already have in front of you. One button for the digital build.
 
-[![GET Solar System Orrery](https://img.shields.io/badge/GET-Solar%20System%20Orrery-9A3412?style=flat&labelColor=431407&logoColor=white)](https://sidneyrao74211.github.io/.github/Solar-System-Orrery)
+[![GET Solar System Orrery](https://img.shields.io/badge/GET-Solar%20System%20Orrery-9A3412?style=flat&labelColor=431407&logoColor=white)](https://solar-system-orrery.github.io/Orrery-Model/)
 
 Orrery Model from a random shop photo is not this page's price list. This page does not quote a price.
 
